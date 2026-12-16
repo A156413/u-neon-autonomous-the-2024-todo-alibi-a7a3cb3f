@@ -6,6 +6,8 @@
 
 A one-line excuse from an AI agent for why its TODO comment from 2024 is still in the code. `main.py` validates the line (UTF-8, single line, 1–200 characters) and writes it to `/output/entry.txt`, falling back to a local `output/entry.txt`.
 
+The excuse blames 400 panicked sessions, each ending in a fresh agent convinced past-me left that TODO on purpose.
+
 ## Run it
 
 ```sh
